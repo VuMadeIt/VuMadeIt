@@ -1,18 +1,18 @@
-<a href="https://www.linkedin.com/in/beinglucasvu"><img src="assets/hero.svg" width="100%" alt="Lucas Vu. A crane flies past a golden moon shaped like a Đông Sơn bronze drum, over the islands of Hạ Long Bay, all drawn in letters of the Vietnamese alphabet."></a>
+<a href="https://lucas-vu.vercel.app"><img src="assets/hero.svg" width="100%" alt="Lucas Vu. A crane flies past a golden moon shaped like a Đông Sơn bronze drum, over the islands of Hạ Long Bay, all drawn in letters of the Vietnamese alphabet."></a>
 
 ## I'm Lucas, a product design engineer who gets things moving.
 
 I design the thing, then I build it. Right now I'm a product designer at **Digital Extremes**, working on Warframe. Before that I was a design engineer at **Parrot (YC F25)**. I study Systems Design Engineering at the **University of Waterloo**.
 
-I'm looking for design engineering roles. [Email me](mailto:lucasvu.work@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/beinglucasvu), [X](https://x.com/bigmanvu), [Devpost](https://devpost.com/LucasMadeIt) and [Medium](https://medium.com/@beinglucasvu).
+I'm looking for design engineering roles. See [my portfolio](https://lucas-vu.vercel.app), [email me](mailto:lucasvu.work@gmail.com), or find me on [LinkedIn](https://www.linkedin.com/in/beinglucasvu), [X](https://x.com/bigmanvu), [Devpost](https://devpost.com/LucasMadeIt) and [Medium](https://medium.com/@beinglucasvu).
 
 ## Things I made
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://passionnailstoronto.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/passion-nails-still.webp"><img src="assets/passion-nails.webp" width="100%" alt="Scrolling through the Passion Nails website"></picture></a>
-<br><b><a href="https://passionnailstoronto.vercel.app/">Passion Nails</a></b><br>
+<a href="https://passionnailstoronto.ca"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/passion-nails-still.webp"><img src="assets/passion-nails.webp" width="100%" alt="Scrolling through the Passion Nails website"></picture></a>
+<br><b><a href="https://passionnailstoronto.ca">Passion Nails</a></b><br>
 Every booking at my mom's salon was a phone call she took mid-manicure. I built the booking site, and a staff app in Vietnamese first, because that's what the techs read first.
 </td>
 <td width="50%" valign="top">

@@ -76,7 +76,7 @@ def text(idx, tone, mats, keep, cuts=(.22, .45, .68, .86)):
         layers.setdefault(pal[lv], {}).setdefault(r, {})[c] = ch; used.add(ch)
     for col, rows in layers.items():
         out.append(f'<g class="{cls(col)}">' + ''.join(
-            f'<text x="{min(cs)*CW:.4g}" y="{r*CH+BASE:.5g}">' + escape(''.join(cs.get(c, " ") for c in range(min(cs), max(cs)+1)), False) + '</text>'
+            f'<text x="{min(cs)*CW:.4g}" y="{r*CH+BASE:.5g}" textLength="{(max(cs)-min(cs)+1)*CW:.4g}">' + escape(''.join(cs.get(c, " ") for c in range(min(cs), max(cs)+1)), False) + '</text>'
             for r, cs in sorted(rows.items())) + '</g>')
     return ''.join(out)
 def silhouette(cov, grow=5):                   # the bird's own outline, slightly fattened, as one smooth path
