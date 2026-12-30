@@ -1,0 +1,35 @@
+name: Update recent work
+
+on:
+  schedule:
+    - cron: '23 11 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/**', '.github/workflows/activity.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: activity
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/activity.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if the list changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update recent work"
+          git push

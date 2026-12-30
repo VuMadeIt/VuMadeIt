@@ -2,7 +2,7 @@
 
 I design the thing, then I build it. Right now I'm a product designer at **Digital Extremes**, working on Warframe. Before that I was a design engineer at **Parrot (YC F25)**. I study Systems Design Engineering at the **University of Waterloo**.
 
-I'm looking for design engineering roles. See [my portfolio](https://lucas-vu.vercel.app), [email me](mailto:lucasvu.work@gmail.com), or find me on [LinkedIn](https://www.linkedin.com/in/beinglucasvu), [X](https://x.com/bigmanvu), [Devpost](https://devpost.com/LucasMadeIt) and [Medium](https://medium.com/@beinglucasvu).
+I'm looking for design engineering roles. See [my portfolio](https://lucasvu.work), [email me](mailto:lucasvu.work@gmail.com), or find me on [LinkedIn](https://www.linkedin.com/in/beinglucasvu), [X](https://x.com/bigmanvu), [Devpost](https://devpost.com/LucasMadeIt) and [Medium](https://medium.com/@beinglucasvu).
 
 ## Things I made
 
@@ -60,3 +60,8 @@ Turns any image into a Christmas sweater, where every square of the grid becomes
 - **Best Use of AI on a Real Inspection**, SOON Hackathon: [Asper](https://devpost.com/software/asper)
 - **3rd place**, UW/UX BLOOM Designathon: [Ripple](https://www.figma.com/proto/01XnqrdkdhHhUCY7Ii3AvT/BLOOM-Designathon-2026?node-id=36-1061&starting-point-node-id=36%3A1061)
 - **3rd place**, UofT UDesignathon: Reboot
+
+## Lately
+
+<!-- activity:start -->
+<!-- activity:end -->
