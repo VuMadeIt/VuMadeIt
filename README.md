@@ -1,8 +1,8 @@
 # I'm Lucas, a product design engineer who gets things moving.
 
-I design the thing, then I build it. Right now I'm a product designer at **Digital Extremes**, working on Warframe. Before that I was a design engineer at **Parrot (YC F25)**. I study Systems Design Engineering at the **University of Waterloo**.
+Right now I'm seeking S26 internship as a design engineer / product designer who ships with code! Previously, I worked as a product designer at **Digital Extremes**, working on Warframe, and before that I was a design engineer at **Parrot (YC F25)**. I study Systems Design Engineering at the **University of Waterloo**.
 
-I'm looking for design engineering roles. See [my portfolio](https://lucasvu.work), [email me](mailto:lucasvu.work@gmail.com), or find me on [LinkedIn](https://www.linkedin.com/in/beinglucasvu), [X](https://x.com/bigmanvu), [Devpost](https://devpost.com/LucasMadeIt) and [Medium](https://medium.com/@beinglucasvu).
+See [my portfolio](https://lucasvu.work), [email me](mailto:lucasvu.work@gmail.com), or find me on [LinkedIn](https://www.linkedin.com/in/beinglucasvu), [X](https://x.com/bigmanvu), and [Devpost](https://devpost.com/LucasMadeIt).
 
 ## Things I made
 
