@@ -64,9 +64,9 @@ Turns any image into a Christmas sweater, where every square of the grid becomes
 ## Lately
 
 <!-- activity:start -->
+- **[urbanplanningportfolio](https://github.com/VuMadeIt/urbanplanningportfolio)**, December 30. for big bro liam
+- **[updated-portfolioi](https://github.com/VuMadeIt/updated-portfolioi)**, December 30. Lucas Vu personal portfolio
+- **[hackcanada-design-system](https://github.com/VuMadeIt/hackcanada-design-system)**, December 30. Hack Canada design system: foundations, rules, components and micro-interactions
 - **[cutpro](https://github.com/VuMadeIt/cutpro)**, December 11. CapCut Pro & Stanley Studio web video editor — 10hr+ streaming edits, local AI, optional ElevenLabs
 - **[country-wheel](https://github.com/VuMadeIt/country-wheel)**, December 4. Spin-the-wheel country picker that exports a 6s 1080x1920 Reel overlay with flags, sound and reveal
-- **[photos-to-youtube](https://github.com/VuMadeIt/photos-to-youtube)**, November 28. Move Google Photos videos to unlisted YouTube playlists by month and place, then remove them from Photos
-- **[hackcanada-design-system](https://github.com/VuMadeIt/hackcanada-design-system)**, November 25. Hack Canada design system: foundations, rules, components and micro-interactions
-- **[tabi](https://github.com/VuMadeIt/tabi)**, November 16. Tabi: the group-chat pet that dies unless your friends actually book the trip (Discord bot)
 <!-- activity:end -->
