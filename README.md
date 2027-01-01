@@ -64,9 +64,9 @@ Turns any image into a Christmas sweater, where every square of the grid becomes
 ## Lately
 
 <!-- activity:start -->
-- **[urbanplanningportfolio](https://github.com/VuMadeIt/urbanplanningportfolio)**, December 30. for big bro liam
+- **[next-in-line](https://github.com/VuMadeIt/next-in-line)**, January 1. A YouTube video whose title and thumbnail show its latest subscriber
+- **[urbanplanningportfolio](https://github.com/VuMadeIt/urbanplanningportfolio)**, December 31. for big bro liam
 - **[updated-portfolioi](https://github.com/VuMadeIt/updated-portfolioi)**, December 30. Lucas Vu personal portfolio
 - **[hackcanada-design-system](https://github.com/VuMadeIt/hackcanada-design-system)**, December 30. Hack Canada design system: foundations, rules, components and micro-interactions
 - **[cutpro](https://github.com/VuMadeIt/cutpro)**, December 11. CapCut Pro & Stanley Studio web video editor — 10hr+ streaming edits, local AI, optional ElevenLabs
-- **[country-wheel](https://github.com/VuMadeIt/country-wheel)**, December 4. Spin-the-wheel country picker that exports a 6s 1080x1920 Reel overlay with flags, sound and reveal
 <!-- activity:end -->
