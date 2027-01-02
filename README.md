@@ -64,7 +64,7 @@ Turns any image into a Christmas sweater, where every square of the grid becomes
 ## Lately
 
 <!-- activity:start -->
-- **[next-in-line](https://github.com/VuMadeIt/next-in-line)**, January 1. A YouTube video whose title and thumbnail show its latest subscriber
+- **[next-in-line](https://github.com/VuMadeIt/next-in-line)**, January 2. A YouTube video whose title and thumbnail show its latest subscriber
 - **[urbanplanningportfolio](https://github.com/VuMadeIt/urbanplanningportfolio)**, December 31. for big bro liam
 - **[updated-portfolioi](https://github.com/VuMadeIt/updated-portfolioi)**, December 30. Lucas Vu personal portfolio
 - **[hackcanada-design-system](https://github.com/VuMadeIt/hackcanada-design-system)**, December 30. Hack Canada design system: foundations, rules, components and micro-interactions
